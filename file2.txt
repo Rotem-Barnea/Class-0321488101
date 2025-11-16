@@ -1,1 +1,2 @@
 file2 with some text in Branch_1
+Second line to modify the file
