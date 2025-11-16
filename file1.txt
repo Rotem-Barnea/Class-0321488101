@@ -1,1 +1,2 @@
 file1 with some text
+Second line to modify the file
